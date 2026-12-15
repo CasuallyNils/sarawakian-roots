@@ -1,0 +1,1 @@
+$host = '127.0.0.1'; $db = 'sarawakian_roots'; $user = 'root';$pass = '';

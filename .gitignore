@@ -1,0 +1,6 @@
+# Local credentials (never commit real passwords)
+config/mail_config.php
+config/db.php
+
+# Optional: local dev session helper
+dev_session.php
